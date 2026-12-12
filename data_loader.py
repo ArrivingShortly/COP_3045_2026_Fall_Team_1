@@ -1,6 +1,7 @@
 ### Data loader
 import pandas as pd
 
+
 def operation(source, dataset1, dataset2, label1, label2, label3):
     """Load and combine vehicle sales and specification datasets."""
     base_path = source

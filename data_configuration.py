@@ -1,8 +1,10 @@
 # Data configuration: sets the parameters for loading, cleaning, and visualizing the automotive datasets.
 from pathlib import Path
-import data_loader
+
 import data_cleaner
+import data_loader
 import data_visualization
+
 
 class DataConfiguration:
     def __init__(self):
