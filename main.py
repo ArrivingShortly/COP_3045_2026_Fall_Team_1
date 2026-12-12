@@ -2,8 +2,9 @@
 """Main entry point for the automotive data analysis application."""
 
 from pathlib import Path
-from data_configuration import DataConfiguration
+
 from automotive_analysis.report import generate_report
+from data_configuration import DataConfiguration
 
 
 def main():

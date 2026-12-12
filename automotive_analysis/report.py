@@ -133,15 +133,19 @@ def calculate_findings(data: pd.DataFrame) -> list[str]:
     highest_make = make_prices.idxmax()
 
     findings = [
-        f"The dataset contains {len(data):,} vehicle records "
-        f"with an average selling price of ${prices.mean():,.2f}.",
-
-        f"The median selling price is ${prices.median():,.2f}, "
-        f"while recorded prices range from ${prices.min():,.2f} "
-        f"to ${prices.max():,.2f}.",
-
-        f"{highest_make} has the highest average selling price "
-        f"in this dataset at ${make_prices.max():,.2f}.",
+        (
+            f"The dataset contains {len(data):,} vehicle records "
+            f"with an average selling price of ${prices.mean():,.2f}."
+        ),
+        (
+            f"The median selling price is ${prices.median():,.2f}, "
+            f"while recorded prices range from ${prices.min():,.2f} "
+            f"to ${prices.max():,.2f}."
+        ),
+        (
+            f"{highest_make} has the highest average selling price "
+            f"in this dataset at ${make_prices.max():,.2f}."
+        ),
     ]
 
     if pd.notna(correlation):
@@ -159,27 +163,7 @@ def calculate_findings(data: pd.DataFrame) -> list[str]:
     return findings
 
 
-def generate_report(
-    data: pd.DataFrame,
-    chart_dir: Path,
-    output_path: Path
-) -> Path:
-    """Generate a PDF containing statistics, comparisons, and charts.
 
-    Args:
-        data: Cleaned automotive dataset.
-        chart_dir: Directory containing generated visualizations.
-        output_path: Destination of the generated PDF.
-
-    Returns:
-        Path to the generated PDF report.
-
-    Raises:
-        ValueError: If the supplied dataset is invalid.
-        FileNotFoundError: If a required visualization is missing.
-        OSError: If the report cannot be written.
-    """
-    validate_data(data)
 
     
 CHARTS = (

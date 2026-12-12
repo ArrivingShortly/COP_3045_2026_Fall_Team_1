@@ -7,11 +7,11 @@ import pandas as pd
 import pytest
 
 from automotive_analysis.report import (
-    validate_data,
+    calculate_findings,
     calculate_statistics,
     create_comparison,
-    calculate_findings,
     generate_report,
+    validate_data,
 )
 
 
