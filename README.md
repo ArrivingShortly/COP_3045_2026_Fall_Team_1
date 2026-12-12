@@ -46,11 +46,11 @@ To simply run the program, simply click on the play button IN the 'main.py' file
 
 
 
-To modify the data that is targeted to be processed, replace the two .csv in the root folder. 
+To modify the data that is targeted to be processed, replace the two .csv in the root folder.
 
 
 
-To change the labels, retype the parameters in the 'data\_configuration.py' file. 
+To change the labels, retype the parameters in the 'data\_configuration.py' file.
 
 
 
@@ -64,63 +64,63 @@ All the data processed in the program should be displayed in the \\output folder
 
 COP3045-Team-1
 
-&#x20;   \_\_\_pycache\_\_\_/                                               # Cache
+\_\_\_pycache\_\_\_/                                               # Cache
 
-&#x20;       data\_cleaner.cpython-314.pyc
+├data\_cleaner.cpython-314.pyc
 
-&#x20;       data\_configuration.cpython-314.pyc
+├data\_configuration.cpython-314.pyc
 
-&#x20;       data\_loader.cpython-314.pyc
+└data\_loader.cpython-314.pyc
 
-&#x20;   .vscode/
+.vscode/
 
-&#x20;       settings.json
+├settings.json
 
-&#x20;   automotive\_analysis/
+├automotive\_analysis/
 
-&#x20;        \_\_\_pycache\_\_\_/
+└\_\_\_pycache\_\_\_/
 
-&#x20;            \_\_init\_\_.cpython-314.pyc                          
+└\_\_init\_\_.cpython-314.pyc
 
-&#x20;            report.cpython-314.pyc
+└report.cpython-314.pyc
 
-&#x20;       \_\_init\_\_.py
+├\_\_init\_\_.py
 
-&#x20;       report.py                                                       # Used to create the PDF document itself
+└report.py                                                       # Used to create the PDF document itself
 
-&#x20;   output/                                                              # Outputted PDF and image files
+output/                                                              # Outputted PDF and image files
 
-&#x20;       Automotive\_Data\_Analysis\_Report.pdf
+├Automotive\_Data\_Analysis\_Report.pdf
 
-&#x20;       viz1\_selling\_price.png
+├viz1\_selling\_price.png
 
-&#x20;       viz2\_correlation.png
+├viz2\_correlation.png
 
-&#x20;       viz3\_mileage\_vs\_price.png
+└viz3\_mileage\_vs\_price.png
 
-&#x20;   car\_sales.csv                                                      # Database
+car\_sales.csv                                                      # Database
 
-&#x20;   data\_cleaner.py                                                  # Module that cleans the data
+data\_cleaner.py                                                  # Module that cleans the data
 
-&#x20;   data\_configuration.py                                         # A class where parameters are set
+data\_configuration.py                                         # A class where parameters are set
 
-&#x20;   data\_loader.py                                                   # Module that sets the data up to be processed
+data\_loader.py                                                   # Module that sets the data up to be processed
 
-&#x20;   data\_visualization.py                                          # Module that creates the charts for the PDF and .png files
+data\_visualization.py                                          # Module that creates the charts for the PDF and .png files
 
-&#x20;   envoriment.py                                                     # Sets up the python environment for the program
+envoriment.py                                                     # Sets up the python environment for the program
 
-&#x20;   generate\_report.py                                            
+generate\_report.py
 
-&#x20;   gitignore
+gitignore
 
-&#x20;   main.py                                                              # The file where the program's operations are called
+main.py                                                              # The file where the program's operations are called
 
-&#x20;   README.md                                                      # README file
+README.md                                                      # README file
 
-&#x20;   test\_report.py                                                   # Used for tests
+test\_report.py                                                   # Used for tests
 
-&#x20;   vehicle\_specs.csv                                                # Database
+vehicle\_specs.csv                                                # Database
 
 
 
@@ -128,7 +128,7 @@ COP3045-Team-1
 
 
 
-The test file is located in the root branch/package. The content of the test is located in the "test\_report.py" file. 
+The test file is located in the root branch/package. The content of the test is located in the "test\_report.py" file.
 
 
 
@@ -141,6 +141,4 @@ If pytest has yet to be installed, type and run "python -m pip install pytest" i
 
 
 If pytest is already install, type and run "python -m pytest -v" in the terminal from the root.
-
-
 
