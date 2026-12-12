@@ -1,48 +1,144 @@
-# COP3045 Automotive Data Analysis Project
+COP 3045 Fall Team 1 Data Analysis project
 
-## Project Overview
 
-This project is an automated data analysis and reporting application built for the COP3045 course. It uses real-world datasets (`car_sales.csv` and `vehicle_specs.csv`) to examine vehicle specifications and sales records, generate visual charts, and produce a PDF report.
 
-## Files Included
+**### OVERVIEW ###**
 
-- `main.py`: Coordinates loading, cleaning, visualization, and PDF report generation.
-- `data_loader.py`: Loads and merges the vehicle sales and specification datasets.
-- `data_cleaner.py`: Cleans duplicates, normalizes text fields, and imputes missing numeric values.
-- `data_visualization.py`: Generates charts from the cleaned dataset.
-- `automotive_analysis/report.py`: Calculates statistics and builds the PDF report (`Automotive_Data_Analysis_Report.pdf`).
-- `generate_report.py`: Standalone report generation entry point.
-- `car_sales.csv`: Historical records of used car sales.
-- `vehicle_specs.csv`: Vehicle specifications and features.
-- `environment.yml`: Conda environment configuration and required dependencies.
 
-## Environment Setup
 
-1. Clone the repository:
-   `git clone [https://github.com/ArrivingShortly/COP_3045_2026_Fall_Team_1.git](https://github.com/ArrivingShortly/COP_3045_2026_Fall_Team_1.git)`
-   `cd COP_3045_2026_Fall_Team_1`
-2. Create and activate the Conda environment:
-   `conda env create -f environment.yml`
-   `conda activate project-env`
+The program is a simple data analysis tool where datasets are loaded, processed, then displayed as a couple of charts in a PDF document.
 
-## Running the Application
 
-Run the full pipeline from the project root:
 
-`python main.py`
+**-Input**: car\_sales.csv and vehicle\_specs.csv files, alongside several descriptive labels; which can be modified in the data\_configuration.py file
 
-This loads both CSV datasets, cleans the data, generates the visualizations (`viz1_selling_price.png`, `viz2_correlation.png`, and `viz3_mileage_vs_price.png`), and outputs `Automotive_Data_Analysis_Report.pdf` in the `output/` directory.
+**-Output**: One PDF and three .png files
 
-If you need to generate the report separately, run:
+**-Limitations:** Only .csv files located in the folder pertaining to the program can be loaded, and only three types of datasets are ultimately displayed: a histogram, a heatmap and a plot graph. Furthermore, only a strict, limited number of variables can be utilized.
 
-`python generate_report.py`
 
-## Verification
 
-Tested on Windows using Anaconda and Python 3.10.22:
+**### INSTALLATION ###**
 
-- Conda environment created and activated successfully.
-- Both CSV datasets loaded and merged without errors.
-- Visualizations and PDF report generated successfully.
 
-These checks confirm the pipeline runs in the configured environment and do not independently verify all analytical edge cases or dataset completeness.
+
+Here all the all components required to run the program. It is recommended to install all the software first, then to set up with appropriate Python version, then to type in the needed commands into the VS Code terminal in order from beginning to end in the text.
+
+
+
+**-Required Software:** Conda, Git and VSCode
+
+**-Python Environment:** project-env
+
+**-Python Version:** 3.14.6
+
+**-Required Packages:** pathlib, pandas, matplotlib, seaborn
+
+**-Necessary terminal commands:** "git clone https://github.com/ArrivingShortly/COP\_3045\_2026\_Fall\_Team\_1.git", "conda create -n project-env python=3.14.6", and "conda activate project-env"
+
+
+
+**### USAGE ###**
+
+
+
+To simply run the program, simply click on the play button IN the 'main.py' file. If you wish to use the terminal instead, simply type "python main.py" from the project root.
+
+
+
+To modify the data that is targeted to be processed, replace the two .csv in the root folder.
+
+
+
+To change the labels, retype the parameters in the 'data\_configuration.py' file.
+
+
+
+All the data processed in the program should be displayed in the \\output folder.
+
+
+
+**### PROJECT STRUCTURE ###**
+
+
+
+COP3045-Team-1
+
+\_\_\_pycache\_\_\_/                                               # Cache
+
+├data\_cleaner.cpython-314.pyc
+
+├data\_configuration.cpython-314.pyc
+
+└data\_loader.cpython-314.pyc
+
+.vscode/
+
+├settings.json
+
+├automotive\_analysis/
+
+└\_\_\_pycache\_\_\_/
+
+└\_\_init\_\_.cpython-314.pyc
+
+└report.cpython-314.pyc
+
+├\_\_init\_\_.py
+
+└report.py                                                       # Used to create the PDF document itself
+
+output/                                                              # Outputted PDF and image files
+
+├Automotive\_Data\_Analysis\_Report.pdf
+
+├viz1\_selling\_price.png
+
+├viz2\_correlation.png
+
+└viz3\_mileage\_vs\_price.png
+
+car\_sales.csv                                                      # Database
+
+data\_cleaner.py                                                  # Module that cleans the data
+
+data\_configuration.py                                         # A class where parameters are set
+
+data\_loader.py                                                   # Module that sets the data up to be processed
+
+data\_visualization.py                                          # Module that creates the charts for the PDF and .png files
+
+envoriment.py                                                     # Sets up the python environment for the program
+
+generate\_report.py
+
+gitignore
+
+main.py                                                              # The file where the program's operations are called
+
+README.md                                                      # README file
+
+test\_report.py                                                   # Used for tests
+
+vehicle\_specs.csv                                                # Database
+
+
+
+**### TESTING ###**
+
+
+
+The test file is located in the root branch/package. The content of the test is located in the "test\_report.py" file.
+
+
+
+pytest is required to run the test.
+
+
+
+If pytest has yet to be installed, type and run "python -m pip install pytest" in the terminal.
+
+
+
+If pytest is already install, type and run "python -m pytest -v" in the terminal from the root.
+
